@@ -29,3 +29,5 @@ This project demonstrates a basic implementation of a real-time vehicle tracking
 ETA prediction
 Multiple bus routes support
 Admin dashboard for fleet monitoring
+
+# this can later be scaled to make further solution to the world of software
