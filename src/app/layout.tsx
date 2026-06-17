@@ -41,6 +41,7 @@ export default function RootLayout({
         >
           <FirebaseClientProvider>
             {children}
+            along with various sums
           </FirebaseClientProvider>
           <Toaster />
         </ThemeProvider>
